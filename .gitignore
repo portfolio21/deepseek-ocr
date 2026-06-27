@@ -1,0 +1,40 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Environment / secrets ---
+.env
+.env.*
+
+# --- Gradio ---
+.gradio/
+flagged/
+
+# --- Node / React (frontend-react) ---
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+
+# --- Logs & temp ---
+*.log
+tmp/
+temp/
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
